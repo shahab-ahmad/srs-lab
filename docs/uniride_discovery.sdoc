@@ -70,3 +70,38 @@ STATEMENT: >>>
 <<<
 
 [[/SECTION]]
+
+[[SECTION]]
+TITLE: Low-Fidelity Wireframe Walkthrough Findings
+
+[REQUIREMENT]
+UID: PROTO-01
+TITLE: Display remaining seat count per trip
+STATEMENT: Source: PROTO-01 (Screen 1 Seat Booking Walkthrough) | Triggered by: Initial booking screen showed route names without live remaining seat count. | Requirement: The system shall display the exact number of remaining seats for each scheduled trip before booking.
+
+[REQUIREMENT]
+UID: PROTO-02
+TITLE: Waiting list option for full routes
+STATEMENT: Source: PROTO-01 (Screen 1 Seat Booking Walkthrough) | Triggered by: Neighbour asked what happens when a 40-seat bus reaches full capacity. | Requirement: When a route trip reaches 40 booked seats, the system shall offer students the option to join a priority waiting list.
+
+[REQUIREMENT]
+UID: PROTO-03
+TITLE: Verify fee status prior to seat booking
+STATEMENT: Source: PROTO-01 (Screen 1 Seat Booking Walkthrough) | Triggered by: Fee status banner placement raised questions about unpaid bookings. | Requirement: The system shall verify and display the student's paid fee status before enabling the Book Seat action.
+
+[REQUIREMENT]
+UID: PROTO-04
+TITLE: Offline trip-start caching for drivers
+STATEMENT: Source: PROTO-01 (Screen 2 Driver Trip Start Walkthrough) | Triggered by: Driver screen assumed continuous mobile data on outer Peshawar roads. | Requirement: If mobile internet connectivity is unavailable, the system shall store the driver's trip-start timestamp locally and sync it automatically once signal returns.
+
+[REQUIREMENT]
+UID: PROTO-05
+TITLE: Route and date filtering on in-charge dashboard
+STATEMENT: Source: PROTO-01 (Screen 3 In-Charge Dashboard Walkthrough) | Triggered by: Flat list of 25 buses made daily monitoring difficult. | Requirement: The system shall allow the Transport in-charge to filter bus occupancy and passenger lists by route and date.
+
+[REQUIREMENT]
+UID: PROTO-06
+TITLE: Booking cancellation cut-off deadline
+STATEMENT: Source: PROTO-01 (Screen 1 Seat Booking Walkthrough) | Triggered by: Cancel button raised the issue of last-minute empty seats. | Requirement: The system shall block seat cancellations after a configurable cut-off time (TBD, e.g., 30 minutes) before scheduled bus departure.
+
+[[/SECTION]]
