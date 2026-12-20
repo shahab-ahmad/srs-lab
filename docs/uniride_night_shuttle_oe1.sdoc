@@ -50,3 +50,81 @@ STATEMENT: >>>
 <<<
 
 [[/SECTION]]
+
+[[SECTION]]
+TITLE: Sourced Night Shuttle Requirements
+
+[REQUIREMENT]
+UID: REQ-NS-01
+TITLE: Fixed evening departure schedule
+STATEMENT: Source: Evening class timetable, Evening student | Requirement: The night shuttle shall depart from the campus pick-up point at 7:35 pm and 9:05 pm on active evening class days.
+
+[REQUIREMENT]
+UID: REQ-NS-02
+TITLE: Maximum passenger capacity limit
+STATEMENT: Source: Vehicle record, Transport in-charge | Requirement: The night shuttle shall carry no more than 30 seated passengers per trip with zero standing passengers.
+
+[REQUIREMENT]
+UID: REQ-NS-03
+TITLE: Lit inside-campus pick-up point
+STATEMENT: Source: Evening student, Safety incident note | Requirement: The night shuttle pick-up point shall be located inside the main campus boundary in a well-lit area near the central security post.
+
+[REQUIREMENT]
+UID: REQ-NS-04
+TITLE: Security office route approval
+STATEMENT: Source: Transport in-charge, Safety incident note | Requirement: The night shuttle route and stop list shall be approved in writing by the university security office before service launches.
+
+[REQUIREMENT]
+UID: REQ-NS-05
+TITLE: Single-trip nightly fuel budget cap
+STATEMENT: Source: Fuel cost sheet, Transport in-charge | Requirement: Night shuttle scheduling shall operate within the existing fuel allocation of one round trip per evening without requiring extra budget.
+
+[REQUIREMENT]
+UID: REQ-NS-06
+TITLE: Advance seat reservation for night trip
+STATEMENT: Source: Evening student, Transport in-charge | Requirement: Evening students shall reserve a seat on the night shuttle at least 2 hours before departure so demand does not exceed 30 seats.
+
+[REQUIREMENT]
+UID: REQ-NS-07
+TITLE: Active evening enrollment verification
+STATEMENT: Source: Evening class timetable, Transport in-charge | Requirement: The system shall verify that a student is enrolled in a 6:00 pm to 9:00 pm evening course before confirming a night shuttle seat.
+
+[REQUIREMENT]
+UID: REQ-NS-08
+TITLE: Designated main-road drop-off stops only
+STATEMENT: Source: Safety incident note, Transport in-charge | Requirement: The night shuttle shall drop passengers only at pre-approved, well-lit main-road stops rather than unlit side streets.
+
+[REQUIREMENT]
+UID: REQ-NS-09
+TITLE: Gate security night passenger manifest
+STATEMENT: Source: Safety incident note, Transport in-charge | Requirement: The system shall send the final night shuttle passenger list to the main gate security office 15 minutes before departure.
+
+[REQUIREMENT]
+UID: REQ-NS-10
+TITLE: Night trip completion confirmation
+STATEMENT: Source: Transport in-charge, Evening student | Requirement: The shuttle driver shall log trip start and safe completion at the final stop so the transport office can confirm all riders exited safely.
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Open Unknowns and Assumptions
+
+[REQUIREMENT]
+UID: UNK-01
+TITLE: Three Open Unknowns (To Be Resolved Before Launch)
+STATEMENT: >>>
+1. Top Drop-Off Areas: Which three Peshawar residential areas have the highest number of evening-class students (requires a quick survey of all evening classes).
+2. Night Insurance Coverage: Whether the university's existing fleet insurance covers student transport after 8:00 pm.
+3. Driver Overtime Policy: How driver overtime or shift rotation is compensated if night duty runs more than three evenings per week.
+<<<
+
+[REQUIREMENT]
+UID: ASM-01
+TITLE: Key Planning Assumptions
+STATEMENT: >>>
+1. One 30-seat university bus is mechanically available and unassigned every evening class night.
+2. Evening classes consistently end on time according to the official 6:00 pm to 9:00 pm timetable.
+3. A regular duty driver and campus gate security staff are available to support the 9:05 pm departure.
+<<<
+
+[[/SECTION]]
