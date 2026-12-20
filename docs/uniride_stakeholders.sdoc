@@ -125,3 +125,45 @@ Strategy: Monitor: review message delivery logs and API uptime periodically.
 <<<
 
 [[/SECTION]]
+
+[[SECTION]]
+TITLE: Power and Interest Grid
+
+[REQUIREMENT]
+UID: GRID-01
+TITLE: Manage Closely (High Power, High/Medium Interest)
+STATEMENT: >>>
+- STK-01 (Student commuters): High power to adopt or reject the booking system and highest daily interest in seat availability.
+- STK-03 (Transport in-charge): High operational authority over bus allotment and high interest in reducing complaints.
+- STK-08 (University IT department): High technical control over server deployment and medium interest in system upkeep.
+<<<
+
+[REQUIREMENT]
+UID: GRID-02
+TITLE: Keep Satisfied (High Power, Low Interest)
+STATEMENT: >>>
+- STK-09 (Vice Chancellor office): High financial and approval authority as project sponsor, but low interest in day-to-day operations.
+<<<
+
+[REQUIREMENT]
+UID: GRID-03
+TITLE: Keep Informed (Low/Medium Power, High/Medium Interest)
+STATEMENT: >>>
+- STK-02 (Faculty and staff commuters): High interest in punctual commutes, but lower decision power than administration.
+- STK-04 (Accounts office clerk): High interest in error-free fee records, with operational rather than policy power.
+- STK-05 (University bus drivers): High interest in simple trip reporting, with medium operational influence on route execution.
+- STK-06 (Parents): High emotional interest in student boarding safety, but low formal power over university systems.
+- STK-07 (Gate security guard): Medium interest in checking gate passenger lists, with low authority over software design.
+<<<
+
+[REQUIREMENT]
+UID: GRID-04
+TITLE: Monitor (Low Power, Low Interest)
+STATEMENT: >>>
+- STK-10 (Peshawar Traffic Authority): Low direct interest in internal seat booking and low day-to-day operational power unless rules are broken.
+- STK-11 (Bus workshop supervisor): Low interest in student bookings and low influence on software decisions.
+- STK-12 (SMS gateway provider): Low interest in university transport rules and low influence beyond message delivery.
+<<<
+
+[[/SECTION]]
+
