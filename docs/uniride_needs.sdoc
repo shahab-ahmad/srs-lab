@@ -1,0 +1,73 @@
+[DOCUMENT]
+TITLE: UniRide Mock Interview Records and Consolidated Needs
+
+[[SECTION]]
+TITLE: Mock Interview Records
+
+[REQUIREMENT]
+UID: INT-01
+TITLE: Interview Record - Transport In-Charge (STK-03)
+STATEMENT: >>>
+Date: 2026-12-20 | Role: Transport in-charge (STK-03)
+Setting: Transport office, 15 minutes, notes only, no recording
+Consent: Agreed orally on 2026-12-20 to anonymous use for coursework.
+
+Raw notes:
+- Seat registration is in paper registers; two staff need three working days each semester.
+- Routes 4 and 7 are always full; route 2 runs half empty.
+- Allotment is currently done by route and department.
+- Parents ring the transport office all morning when a bus is late.
+- Accounts office requires fee verification before confirming a seat.
+
+Needs heard (verbatim):
+- "I cannot see which seats are taken until I manually count the register."
+- "I decide who goes on which bus; students cannot just pick any bus freely."
+- "Parents ring me all morning. I want them to see where the bus is."
+
+Follow-ups: Check daily fee clearance format with Accounts officer (STK-04).
+<<<
+
+[REQUIREMENT]
+UID: INT-02
+TITLE: Interview Record - Student Commuter (STK-01)
+STATEMENT: >>>
+Date: 2026-12-20 | Role: Student commuter (STK-01)
+Setting: Campus corridor, 15 minutes, notes only, no recording
+Consent: Agreed orally on 2026-12-20 to anonymous use for coursework.
+
+Raw notes:
+- Students stand at Peshawar stops without knowing if the bus already passed or is delayed.
+- Students want flexibility to book or cancel a seat on the day they travel.
+- Many students want to pick their preferred bus and route directly.
+- Fee disputes happen even after paying at the bank counter.
+
+Needs heard (verbatim):
+- "I want to choose my own bus and seat without standing in a three-day queue."
+- "I want to know where my bus is before I leave home in the morning."
+- "I want to book a seat on the day I decide to ride."
+
+Follow-ups: Survey 10 students across Hayatabad and Ring Road routes.
+<<<
+
+[REQUIREMENT]
+UID: INT-03
+TITLE: Interview Record - Bus Driver and Parent Perspective (STK-05, STK-06)
+STATEMENT: >>>
+Date: 2026-12-20 | Role: University bus driver (STK-05) and Parent (STK-06)
+Setting: Bus terminal, 15 minutes, notes only, no recording
+Consent: Agreed orally on 2026-12-20 to anonymous use for coursework.
+
+Raw notes:
+- Drivers do not want their personal phone location tracked outside official trip hours.
+- Drivers need a quick way to check valid passengers at stops and main gate.
+- Parents worry if their child boarded the return bus on time.
+
+Needs heard (verbatim):
+- "I do not want my phone location shared outside an active trip."
+- "I need a simple list of who is allowed on my bus for this trip."
+- "I need to know when my child boards the university bus and if there is a delay."
+
+Follow-ups: Confirm gate verification workflow with Gate security (STK-07).
+<<<
+
+[[/SECTION]]
