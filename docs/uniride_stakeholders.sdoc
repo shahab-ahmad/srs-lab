@@ -1,0 +1,127 @@
+[DOCUMENT]
+TITLE: UniRide Stakeholder Register and Power-Interest Grid
+
+[[SECTION]]
+TITLE: Stakeholder Register
+
+[REQUIREMENT]
+UID: STK-01
+TITLE: Student commuters
+STATEMENT: >>>
+Category: User
+Interest: High | Influence: High
+Concerns: Finding an available seat easily, knowing exact bus arrival times at stops, and avoiding overcrowding.
+Strategy: Manage closely: involve in usability feedback and seat booking workflow reviews.
+<<<
+
+[REQUIREMENT]
+UID: STK-02
+TITLE: Faculty and administrative staff commuters
+STATEMENT: >>>
+Category: User
+Interest: High | Influence: Medium
+Concerns: Reliable morning and afternoon departures so classes and office duties are not missed.
+Strategy: Keep informed: update on schedule changes and consult on route timings.
+<<<
+
+[REQUIREMENT]
+UID: STK-03
+TITLE: Transport in-charge
+STATEMENT: >>>
+Category: Operator
+Interest: High | Influence: High
+Concerns: Fewer daily complaints from students, accurate demand data per route, and keeping control of bus allotment.
+Strategy: Manage closely: conduct interviews and review every major release.
+<<<
+
+[REQUIREMENT]
+UID: STK-04
+TITLE: Accounts office clerk
+STATEMENT: >>>
+Category: Operator
+Interest: High | Influence: Medium
+Concerns: Avoiding monthly fee disputes and verifying student payment status quickly without manual ledger errors.
+Strategy: Keep informed: consult on fee verification workflows and daily fee file format.
+<<<
+
+[REQUIREMENT]
+UID: STK-05
+TITLE: University bus drivers
+STATEMENT: >>>
+Category: User
+Interest: High | Influence: Medium
+Concerns: Simple trip start and end reporting without complex screens while driving on busy Peshawar roads.
+Strategy: Keep informed: test mobile interface simplicity and gather route feedback.
+<<<
+
+[REQUIREMENT]
+UID: STK-06
+TITLE: Parents of commuting students
+STATEMENT: >>>
+Category: Affected non-user
+Interest: High | Influence: Low
+Concerns: Knowing safely and on time whether their child has boarded the university bus or if a bus is delayed.
+Strategy: Keep informed: send clear SMS boarding and delay notifications.
+<<<
+
+[REQUIREMENT]
+UID: STK-07
+TITLE: University main gate security guard
+STATEMENT: >>>
+Category: Affected non-user
+Interest: Medium | Influence: Low
+Concerns: Quickly checking the valid passenger list per bus at the campus gate without causing traffic queues.
+Strategy: Keep informed: provide a simple read-only bus passenger list view.
+<<<
+
+[REQUIREMENT]
+UID: STK-08
+TITLE: University IT department
+STATEMENT: >>>
+Category: Operator
+Interest: Medium | Influence: High
+Concerns: Hosting the system within existing server limits, data security, and keeping maintenance minimal.
+Strategy: Manage closely: align on server architecture, backups, and access rules.
+<<<
+
+[REQUIREMENT]
+UID: STK-09
+TITLE: Vice Chancellor office
+STATEMENT: >>>
+Category: Sponsor
+Interest: Low | Influence: High
+Concerns: Smooth campus transport operations, budget control, and avoiding student protests over bus shortages.
+Strategy: Keep satisfied: report progress and cost savings at key project milestones.
+<<<
+
+[REQUIREMENT]
+UID: STK-10
+TITLE: Peshawar Traffic Authority
+STATEMENT: >>>
+Category: Regulator
+Interest: Low | Influence: Low
+Concerns: Ensuring university buses follow city traffic rules, safe passenger capacity limits, and designated stops.
+Strategy: Monitor: check compliance with local transport regulations occasionally.
+<<<
+
+[REQUIREMENT]
+UID: STK-11
+TITLE: Bus workshop and maintenance supervisor
+STATEMENT: >>>
+Category: Supplier
+Interest: Low | Influence: Low
+Concerns: Knowing which buses completed daily trips so routine servicing can be scheduled without affecting routes.
+Strategy: Monitor: share basic bus trip logs when maintenance schedules are updated.
+<<<
+
+[REQUIREMENT]
+UID: STK-12
+TITLE: SMS gateway service provider
+STATEMENT: >>>
+Category: Supplier
+Interest: Low | Influence: Low
+Concerns: Receiving properly formatted API message requests and maintaining reliable SMS delivery rates.
+Strategy: Monitor: review message delivery logs and API uptime periodically.
+<<<
+
+[[/SECTION]]
