@@ -1,0 +1,31 @@
+@startsalt
+{
+  {+
+    <b>Screen 1: Seat Booking (Student)</b>
+    ---
+    Route: | ^Hayatabad Route 1^
+    Trip:  | ^07:30 AM Morning^
+    Seats Remaining: | [ 12 / 40 ]
+    Status: | "Fee Status: VERIFIED (Paid)"
+    [ Book Seat ] | [ Cancel Booking ]
+  }
+  |
+  {+
+    <b>Screen 2: Trip Start (Driver)</b>
+    ---
+    Today's Assigned Trip: | "Bus 04 - Route 1"
+    Verified Passengers:   | "34 / 40"
+    [   START TRIP   ]
+    [    END TRIP    ]
+  }
+  |
+  {+
+    <b>Screen 3: In-Charge Dashboard</b>
+    ---
+    Filter Route: | ^All Routes^
+    Filter Date:  | "2026-12-20"
+    "Route 1: 38/40 | Route 2: 19/40"
+    [ View Student List ] | [ Allot / Override ]
+  }
+}
+@endsalt

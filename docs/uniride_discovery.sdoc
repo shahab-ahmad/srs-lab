@@ -1,0 +1,72 @@
+[DOCUMENT]
+TITLE: UniRide Document Analysis, Wireframe Walkthrough, and Workshop Plan
+
+[[SECTION]]
+TITLE: Document Analysis (Hidden Business Rules)
+
+[REQUIREMENT]
+UID: RULE-01
+TITLE: Distance-based fee slabs
+STATEMENT: Source: DOC-01 (University Transport Fee Circular) | Testable Rule: Monthly transport fee shall be charged according to three distance bands: Band A up to 10 km, Band B from 10 to 20 km, and Band C above 20 km.
+
+[REQUIREMENT]
+UID: RULE-02
+TITLE: Monthly fee due date and late penalty
+STATEMENT: Source: DOC-01 (University Transport Fee Circular) | Testable Rule: Transport fees shall be due by the 5th day of each month, and a late fee surcharge shall apply after the 10th day.
+
+[REQUIREMENT]
+UID: RULE-03
+TITLE: Stamped fee slip requirement
+STATEMENT: Source: DOC-01 (University Transport Fee Circular) | Testable Rule: A student's seat reservation shall be confirmed only after a stamped accounts fee slip or verified payment record is presented.
+
+[REQUIREMENT]
+UID: RULE-04
+TITLE: Mid-month cancellation policy
+STATEMENT: Source: DOC-01 (University Transport Fee Circular) | Testable Rule: Cancelling a transport seat after the 15th of the month shall earn zero fee refund for that month.
+
+[REQUIREMENT]
+UID: RULE-05
+TITLE: Faculty and staff fee concession
+STATEMENT: Source: DOC-01 (University Transport Fee Circular) | Testable Rule: University faculty and administrative staff shall be billed exactly 50% of the standard student transport fee for the same distance band.
+
+[REQUIREMENT]
+UID: RULE-06
+TITLE: Maximum bus seating capacity
+STATEMENT: Source: DOC-02 (University Route and Fleet Sheet) | Testable Rule: Each university bus has a strict capacity of 40 seated passengers with zero standing passengers permitted, so a trip is marked full at 40 bookings.
+
+[REQUIREMENT]
+UID: RULE-07
+TITLE: Maximum stop waiting window
+STATEMENT: Source: DOC-02 (University Route and Fleet Sheet) | Testable Rule: A bus shall wait at most 5 minutes at any designated stop beyond its scheduled departure time.
+
+[REQUIREMENT]
+UID: RULE-08
+TITLE: Single-route restriction and transfer approval
+STATEMENT: Source: DOC-02 (University Route and Fleet Sheet) | Testable Rule: A student shall hold an active seat on one route only; changing routes mid-semester requires written approval from the Transport in-charge.
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: 45-Minute Stakeholder Workshop Plan
+
+[REQUIREMENT]
+UID: WRK-01
+TITLE: Workshop Ground Rules and Facilitation Techniques
+STATEMENT: >>>
+Participants: Transport in-charge (STK-03), Accounts clerk (STK-04), 2 Student representatives (STK-01), 1 Bus driver (STK-05).
+Ground Rules: No criticism during idea generation, quantity first, build on others' ideas, and stay within time-boxes.
+Methods Used: Silent writing on sticky notes, Affinity grouping, and Dot voting (3 dots per participant).
+<<<
+
+[REQUIREMENT]
+UID: WRK-02
+TITLE: Timed 45-Minute Agenda
+STATEMENT: >>>
+- 00-05 min (Purpose and Rules): Facilitator states workshop goal (prioritizing top transport bottlenecks) and explains ground rules.
+- 05-15 min (Write Alone - Silent Writing): Each participant writes one transport problem or bottleneck per sticky note silently.
+- 15-25 min (Group the Notes - Affinity Grouping): Participants cluster similar sticky notes on the board and agree on a category title for each cluster.
+- 25-35 min (Vote - Dot Voting): Each participant receives 3 sticky dots to place on the problem groups that matter most to them.
+- 35-45 min (Summarise): Facilitator reads the top three voted problem groups aloud and assigns an owner to write them up as draft needs.
+<<<
+
+[[/SECTION]]
