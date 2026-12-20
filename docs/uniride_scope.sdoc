@@ -1,0 +1,58 @@
+[DOCUMENT]
+TITLE: UniRide System Context and Scope
+
+[[SECTION]]
+TITLE: System Context Diagram
+
+[REQUIREMENT]
+UID: CTX-001
+TITLE: UniRide Context Diagram
+STATEMENT: >>>
+The UniRide context diagram is rendered as an SVG asset at `_assets/context.svg` (generated from `context.puml`). It defines the single system boundary for UniRide and 14 directional data flows across seven external entities: Student or staff (STK-01, STK-02), Transport in-charge (STK-03), Accounts officer (STK-04), Driver (STK-05), Parent (STK-06), Gate security (STK-07), and technical suppliers SMS gateway and Bus GPS device (linked to STK-08).
+<<<
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Scope Boundary
+
+[REQUIREMENT]
+UID: SCP-01
+TITLE: In Scope
+STATEMENT: >>>
+1. Online seat booking and cancellation for students and staff.
+2. Fee payment status display per student.
+3. Trip start and end reporting by bus drivers.
+4. Live bus location and delay notices for students and parents.
+5. Digital passenger list per bus for university gate security.
+6. Route allotment management and route demand reports for the transport office.
+<<<
+
+[REQUIREMENT]
+UID: SCP-02
+TITLE: Out of Scope
+STATEMENT: >>>
+1. Automated bus route planning and route optimisation.
+2. Vehicle maintenance and repair management.
+3. Driver payroll and salary processing.
+4. Building a custom online payment gateway.
+<<<
+
+[REQUIREMENT]
+UID: SCP-03
+TITLE: Assumptions
+STATEMENT: >>>
+1. University buses have working GPS devices or driver phones to report live location.
+2. The accounts office can export and supply a daily updated student fee status file.
+3. Most students and staff have access to a basic smartphone or campus kiosk to book seats.
+<<<
+
+[REQUIREMENT]
+UID: SCP-04
+TITLE: Constraints
+STATEMENT: >>>
+1. Mobile internet connectivity can be intermittent on Peshawar routes and campus power cuts may occur.
+2. The entire system must be hosted on a single university server within the existing IT department budget.
+<<<
+
+[[/SECTION]]
