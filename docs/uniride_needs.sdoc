@@ -71,3 +71,119 @@ Follow-ups: Confirm gate verification workflow with Gate security (STK-07).
 <<<
 
 [[/SECTION]]
+
+[[SECTION]]
+TITLE: Consolidated Draft Stakeholder Needs
+
+[REQUIREMENT]
+UID: NEED-01
+STATUS: Draft
+TITLE: View taken and available seats per route
+STATEMENT: Source: INT-01 (Transport in-charge STK-03) | Conflict Flag: None. | Need: I need to see which seats are taken and available on each bus route without manually counting paper registers.
+
+[REQUIREMENT]
+UID: NEED-02
+STATUS: Draft
+TITLE: Control bus allotment by route and department
+STATEMENT: Source: INT-01 (Transport in-charge STK-03) | Conflict Flag: Clashes with NEED-05. | Need: I need to keep control over who is allotted to which route and bus so capacity stays balanced.
+
+[REQUIREMENT]
+UID: NEED-03
+STATUS: Draft
+TITLE: Know route-level passenger demand
+STATEMENT: Source: INT-01 (Transport in-charge STK-03) | Conflict Flag: None. | Need: I need accurate daily passenger counts per route so I can reassign underused buses to overcrowded routes.
+
+[REQUIREMENT]
+UID: NEED-04
+STATUS: Draft
+TITLE: Reduce manual semester registration workload
+STATEMENT: Source: INT-01 (Transport in-charge STK-03) | Conflict Flag: None. | Need: I need student seat registration to complete quickly at the start of each term instead of taking three days of staff time.
+
+[REQUIREMENT]
+UID: NEED-05
+STATUS: Draft
+TITLE: Choose preferred bus and seat freely
+STATEMENT: Source: INT-02 (Student commuter STK-01) | Conflict Flag: Clashes with NEED-02. | Need: I want to choose my own preferred bus and seat directly rather than being restricted to manual office allotment.
+
+[REQUIREMENT]
+UID: NEED-06
+STATUS: Draft
+TITLE: Check live bus location before leaving home
+STATEMENT: Source: INT-02 (Student commuter STK-01) | Conflict Flag: None. | Need: I want to know where my bus is and whether it is delayed before I leave home for my stop.
+
+[REQUIREMENT]
+UID: NEED-07
+STATUS: Draft
+TITLE: Cancel a reserved seat when not travelling
+STATEMENT: Source: INT-02 (Student commuter STK-01) | Conflict Flag: None. | Need: I want to release or cancel my reserved seat easily when I am not travelling so another student can use it.
+
+[REQUIREMENT]
+UID: NEED-08
+STATUS: Draft
+TITLE: Verify personal fee clearance status
+STATEMENT: Source: INT-02 (Student commuter STK-01) | Conflict Flag: None. | Need: I need to see whether my transport fee payment is verified so I do not face boarding disputes at the bus.
+
+[REQUIREMENT]
+UID: NEED-09
+STATUS: Draft
+TITLE: View valid passenger list per trip
+STATEMENT: Source: INT-03 (Bus driver STK-05) | Conflict Flag: None. | Need: I need a clear list of registered passengers for my current trip so I can verify riders quickly at stops and the campus gate.
+
+[REQUIREMENT]
+UID: NEED-10
+STATUS: Draft
+TITLE: Record trip start and completion simply
+STATEMENT: Source: INT-03 (Bus driver STK-05) | Conflict Flag: None. | Need: I need a quick, distraction-free way to mark when my bus trip starts and ends on busy routes.
+
+[REQUIREMENT]
+UID: NEED-11
+STATUS: Draft
+TITLE: Protect driver location privacy outside trips
+STATEMENT: Source: INT-03 (Bus driver STK-05) | Conflict Flag: Clashes with NEED-13. | Need: I do not want my phone or personal location tracked or shared outside active scheduled bus trips.
+
+[REQUIREMENT]
+UID: NEED-12
+STATUS: Draft
+TITLE: Receive child boarding confirmation
+STATEMENT: Source: INT-03 (Parent STK-06) | Conflict Flag: None. | Need: I need to know when my child has boarded the university bus for campus or the return trip home.
+
+[REQUIREMENT]
+UID: NEED-13
+STATUS: Draft
+TITLE: View continuous bus location during school hours
+STATEMENT: Source: INT-03 (Parent STK-06) | Conflict Flag: Clashes with NEED-11. | Need: I want to see where the university bus is at any time during the day without calling the transport office.
+
+[REQUIREMENT]
+UID: NEED-14
+STATUS: Draft
+TITLE: Enforce fee payment before seat confirmation
+STATEMENT: Source: INT-01 (Transport in-charge STK-03) | Conflict Flag: Clashes with NEED-15. | Need: I need a student's transport fee confirmed as paid before a seat booking is finalized.
+
+[REQUIREMENT]
+UID: NEED-15
+STATUS: Draft
+TITLE: Book a seat on the day of travel
+STATEMENT: Source: INT-02 (Student commuter STK-01) | Conflict Flag: Clashes with NEED-14. | Need: I want to book a seat on the same day I decide to ride without waiting for prior counter fee clearance.
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Stakeholder Conflict Analysis
+
+[REQUIREMENT]
+UID: CNF-01
+TITLE: Conflict 1 - Route Allotment Control vs. Free Seat Choice (NEED-02 vs. NEED-05)
+STATEMENT: Transport in-charge (NEED-02) needs strict administrative control over route and bus allotment to prevent empty or overloaded buses, whereas students (NEED-05) want free choice to pick any bus and seat.
+
+[REQUIREMENT]
+UID: CNF-02
+TITLE: Conflict 2 - Advance Fee Verification vs. Same-Day Booking (NEED-14 vs. NEED-15)
+STATEMENT: Administration and accounts (NEED-14) require fee payment confirmation before locking a seat, whereas students (NEED-15) want instant same-day booking flexibility.
+
+[REQUIREMENT]
+UID: CNF-03
+TITLE: Conflict 3 - Driver Location Privacy vs. Continuous Bus Visibility (NEED-11 vs. NEED-13)
+STATEMENT: Drivers (NEED-11) refuse location sharing outside active trip hours for personal privacy, whereas parents (NEED-13) want continuous visibility of bus whereabouts throughout the day.
+
+[[/SECTION]]
+
