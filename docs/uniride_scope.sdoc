@@ -56,3 +56,22 @@ STATEMENT: >>>
 <<<
 
 [[/SECTION]]
+
+[[SECTION]]
+TITLE: Context Flow Verification
+
+[REQUIREMENT]
+UID: CTX-002
+TITLE: Register to Context Flow Traceability
+STATEMENT: >>>
+Every outside party in the UniRide context diagram (`_assets/context.svg`) maps directly to the stakeholder register (`uniride_stakeholders.sdoc`) with active bidirectional or directional data flows:
+1. Student or staff (STK-01, STK-02): 2 flows (booking request/cancellation; booking/bus status).
+2. Driver (STK-05): 2 flows (trip start/end reports; passenger list per trip).
+3. Transport in-charge (STK-03): 2 flows (routes/buses/allotment rules; demand and occupancy reports).
+4. Accounts officer (STK-04): 2 flows (fee records; fee status per student).
+5. Parent (STK-06): 2 flows (linked-student request; boarding and delay notices).
+6. Gate security (STK-07): 1 flow (passenger list per bus).
+7. SMS gateway and Bus GPS device (linked to STK-08): 3 flows (message requests, delivery status, location readings).
+<<<
+
+[[/SECTION]]
