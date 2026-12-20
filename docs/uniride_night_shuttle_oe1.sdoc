@@ -1,0 +1,52 @@
+[DOCUMENT]
+TITLE: UniRide Night Shuttle Elicitation (OE-1)
+
+[[SECTION]]
+TITLE: One-Page Elicitation Plan
+
+[REQUIREMENT]
+UID: PLAN-01
+TITLE: Step 1 - Document Analysis (15 Minutes)
+STATEMENT: Aimed at: Evening class timetable, fuel cost sheet, and past safety incident note. | Justification: Cheapest and fastest way to extract exact evening class end times, vehicle fuel budget limits, and documented campus security incidents before using stakeholder interview slots.
+
+[REQUIREMENT]
+UID: PLAN-02
+TITLE: Step 2 - Semi-Structured Interview with Transport In-Charge (10 Minutes)
+STATEMENT: Aimed at: Transport in-charge (STK-03). | Justification: Owns the single available 30-seat vehicle, route permissions, driver duty shifts, and zero-extra-budget constraint.
+
+[REQUIREMENT]
+UID: PLAN-03
+TITLE: Step 3 - Semi-Structured Interview with Evening-Class Student (10 Minutes)
+STATEMENT: Aimed at: Evening-class student representative (STK-01). | Justification: Primary end user who knows actual departure habits, drop-off demand areas, and personal safety concerns after dark.
+
+[REQUIREMENT]
+UID: PLAN-04
+TITLE: Step 4 - Low-Fidelity Prototype & Workshop (0 Minutes - Deliberately Skipped)
+STATEMENT: Aimed at: None (Skipped). | Justification: No screen layout question was open yet, and with only two 10-minute stakeholder slots available, confirming operational feasibility and safety constraints took priority.
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Honest Elicitation Log (Yielded vs. Missed)
+
+[REQUIREMENT]
+UID: LOG-01
+TITLE: What Elicitation Yielded
+STATEMENT: >>>
+- Evening classes end at three fixed times: 6:00 pm, 7:30 pm, and 9:00 pm (Source: Evening class timetable).
+- Exactly one 30-seat shuttle bus is available for night duty with zero extra capital budget (Source: Transport in-charge & vehicle record).
+- Existing fuel allocation covers at most one extra night trip per evening (Source: Fuel cost sheet).
+- One minor safety/harassment incident occurred near the unlit east gate after 8:30 pm last term (Source: Safety incident note & student interview).
+<<<
+
+[REQUIREMENT]
+UID: LOG-02
+TITLE: What Elicitation Missed (Gaps)
+STATEMENT: >>>
+- Which three Peshawar residential areas have the highest concentration of evening students (one student interview is too small a sample).
+- Whether the university vehicle insurance policy covers night-time passenger transport after 8:00 pm.
+- Direct views of evening faculty/staff and parents of female evening students.
+- Driver overtime pay rules if night duty extends beyond three evenings per week.
+<<<
+
+[[/SECTION]]
