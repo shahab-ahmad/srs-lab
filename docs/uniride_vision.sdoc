@@ -1,20 +1,66 @@
 [DOCUMENT]
 TITLE: UniRide Vision and Scope Document
 
-[SECTION]
+[[SECTION]]
 TITLE: Problem Statement
 
 [REQUIREMENT]
 UID: PROB-001
 STATEMENT: Students and staff commute to campus daily on 25 university buses across Peshawar routes. Currently, seat registration is recorded manually in paper registers, taking staff three working days each semester, while fees are paid at the accounts counter. Passengers waiting at stops have no visibility into bus locations or seat availability, causing some buses to run overcrowded while others remain nearly empty. Monthly fee disputes consume valuable time of the transport in-charge and accounts staff. Furthermore, parents cannot verify whether their child has boarded a bus, and the university lacks reliable route-demand data to plan its fleet effectively.
 
-[/SECTION]
+[[/SECTION]]
 
-[SECTION]
+[[SECTION]]
 TITLE: Vision Statement
 
 [REQUIREMENT]
 UID: VIS-001
 STATEMENT: For students, staff, and parents who need dependable daily campus transport, UniRide is a campus transport management system that lets users book seats, view fee status, and track live bus status in one place. Unlike manual paper registers and counter payments, our product gives the transport office real-time seat availability and accurate route-demand data for every bus route.
 
-[/SECTION]
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Business Objectives
+
+[REQUIREMENT]
+UID: OBJ-001
+TITLE: Faster seat registration
+STATEMENT: Measure: Staff hours spent registering seats at the start of each semester. Target: Reduce registration time from three working days to under one hour within one term.
+
+[REQUIREMENT]
+UID: OBJ-002
+TITLE: Fewer fee disputes
+STATEMENT: Measure: Number of fee-related disputes handled by the accounts office per month. Target: Reduce monthly fee disputes by at least 70% within two terms.
+
+[REQUIREMENT]
+UID: OBJ-003
+TITLE: Less bus overcrowding
+STATEMENT: Measure: Share of daily bus trips carrying more passengers than available seats. Target: Keep overcrowded trips under 5% of all trips within one term.
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Scope
+
+[REQUIREMENT]
+UID: SCP-IN-001
+TITLE: In Scope
+STATEMENT: >>>
+1. Online seat booking and cancellation for students and staff.
+2. Fee payment status tracking per student.
+3. Trip start and end reporting by bus drivers.
+4. Digital passenger list per bus for university gate security.
+<<<
+
+[REQUIREMENT]
+UID: SCP-OUT-001
+TITLE: Out of Scope
+STATEMENT: >>>
+1. Automated bus route planning and optimisation.
+2. Vehicle maintenance and repair management.
+3. Driver payroll and salary processing.
+4. Building a custom online payment gateway.
+<<<
+
+[[/SECTION]]
+
