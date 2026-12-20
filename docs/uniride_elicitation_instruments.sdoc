@@ -1,0 +1,81 @@
+[DOCUMENT]
+TITLE: UniRide Elicitation Instruments and Pilot Log
+
+[[SECTION]]
+TITLE: Ethics, Consent, and Anonymisation Protocol
+
+[REQUIREMENT]
+UID: ETH-01
+TITLE: Interview and Survey Consent Statement
+STATEMENT: >>>
+1. Introduction: State researcher identity and explain that data is collected solely for the 5th-semester Software Requirement Engineering coursework on campus transport.
+2. Permission: Obtain explicit oral or written consent before taking notes; no audio or video recordings will be committed to the repository.
+3. Anonymisation: Record only stakeholder roles (e.g., Transport in-charge STK-03, Student STK-01) or pseudonyms—never real personal names or phone numbers.
+<<<
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Semi-Structured Interview Guide (Transport In-Charge STK-03)
+
+[REQUIREMENT]
+UID: INT-G01
+TITLE: Question 1 (Warm-up)
+STATEMENT: Seeks: Role overview and daily responsibilities. Question: How long have you managed campus transport operations, and what does a typical morning shift look like for you?
+
+[REQUIREMENT]
+UID: INT-G02
+TITLE: Question 2 (Warm-up)
+STATEMENT: Seeks: Fleet and route scale. Question: How many buses and Peshawar routes are currently active under your supervision this semester?
+
+[REQUIREMENT]
+UID: INT-G03
+TITLE: Question 3 (Current Process)
+STATEMENT: Seeks: Current seat registration workflow. Question: Walk me through how a student gets a bus seat today, from first request to first ride.
+
+[REQUIREMENT]
+UID: INT-G04
+TITLE: Question 4 (Allotment Rules with Probe 1)
+STATEMENT: Seeks: Allotment criteria and overflow handling. Question: How do you decide which student rides which bus? Probe 1: What happens when a specific route becomes completely full?
+
+[REQUIREMENT]
+UID: INT-G05
+TITLE: Question 5 (Current Process)
+STATEMENT: Seeks: Daily trip monitoring and attendance. Question: How do you currently verify whether a bus departed on time and which students boarded it?
+
+[REQUIREMENT]
+UID: INT-G06
+TITLE: Question 6 (Pain Points with Probe 2)
+STATEMENT: Seeks: Real example of seat disputes. Question: Tell me about the last time a seat or fee dispute happened. Probe 2: What happened next, and how long did it take to resolve?
+
+[REQUIREMENT]
+UID: INT-G07
+TITLE: Question 7 (Pain Points)
+STATEMENT: Seeks: Peak semester workload bottlenecks. Question: Which tasks consume most of your staff's time during the first week of a new semester?
+
+[REQUIREMENT]
+UID: INT-G08
+TITLE: Question 8 (Pain Points)
+STATEMENT: Seeks: Parent and gate security coordination issues. Question: What kinds of phone calls or inquiries do you receive from parents or main gate security during bus hours?
+
+[REQUIREMENT]
+UID: INT-G09
+TITLE: Question 9 (Constraints)
+STATEMENT: Seeks: University policy and accounts rules. Question: Which university administration or accounts office rules limit how you allot seats or change routes?
+
+[REQUIREMENT]
+UID: INT-G10
+TITLE: Question 10 (Constraints)
+STATEMENT: Seeks: Operational and technical limitations. Question: What practical challenges on Peshawar routes (such as traffic, network coverage, or driver schedules) affect daily trips?
+
+[REQUIREMENT]
+UID: INT-G11
+TITLE: Question 11 (Priority)
+STATEMENT: Seeks: Highest-impact operational improvement. Question: If one thing about the current transport process could change next semester, what should it be?
+
+[REQUIREMENT]
+UID: INT-G12
+TITLE: Question 12 (Wrap-up)
+STATEMENT: Seeks: Missed stakeholders and reference documents. Question: Who else in the university should we speak to about bus operations, and which existing registers or forms should we review?
+
+[[/SECTION]]
