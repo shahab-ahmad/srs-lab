@@ -79,3 +79,69 @@ TITLE: Question 12 (Wrap-up)
 STATEMENT: Seeks: Missed stakeholders and reference documents. Question: Who else in the university should we speak to about bus operations, and which existing registers or forms should we review?
 
 [[/SECTION]]
+
+[[SECTION]]
+TITLE: Student Commuter Questionnaire
+
+[REQUIREMENT]
+UID: SUR-Q01
+TITLE: Item 1 (Single Choice)
+STATEMENT: Which Peshawar bus route do you use most frequently? Options: [Route 1: Hayatabad | Route 2: University Town / Saddar | Route 3: Ring Road / Kohat Road | Route 4: Charsadda Road | Other].
+
+[REQUIREMENT]
+UID: SUR-Q02
+TITLE: Item 2 (Single Choice)
+STATEMENT: How many days per week do you ride the university bus? Options: [1-2 days | 3-4 days | 5 days | Only occasionally].
+
+[REQUIREMENT]
+UID: SUR-Q03
+TITLE: Item 3 (5-Point Scale)
+STATEMENT: How easy is it to get a seat on your preferred bus today? Scale: 1 (Very difficult) to 5 (Very easy).
+
+[REQUIREMENT]
+UID: SUR-Q04
+TITLE: Item 4 (Multiple Choice)
+STATEMENT: Which of the following transport issues have you experienced in the last month? Options: [No seat available / standing in bus | Bus arrived more than 10 minutes late | Unclear fee verification status | Did not know whether bus had departed | None of these].
+
+[REQUIREMENT]
+UID: SUR-Q05
+TITLE: Item 5 (5-Point Scale)
+STATEMENT: How often does your morning bus arrive more than 10 minutes behind schedule? Scale: 1 (Never) to 5 (Almost every day).
+
+[REQUIREMENT]
+UID: SUR-Q06
+TITLE: Item 6 (Single Choice)
+STATEMENT: How do you currently find out when your bus will arrive at your stop? Options: [WhatsApp group messages | Calling driver or friends | Waiting at the stop without updates | Transport office notice].
+
+[REQUIREMENT]
+UID: SUR-Q07
+TITLE: Item 7 (5-Point Scale)
+STATEMENT: How likely are you to use a phone or SMS-based seat booking and bus status service? Scale: 1 (Very unlikely) to 5 (Very likely).
+
+[REQUIREMENT]
+UID: SUR-Q08
+TITLE: Item 8 (Open-Ended)
+STATEMENT: What single change would improve your daily university bus commute the most? (Free text response).
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Neighbour Pilot Test Log
+
+[REQUIREMENT]
+UID: PLT-01
+TITLE: Pilot Correction 1 (Item 3 - Double-Barrelled and Leading Wording)
+STATEMENT: First draft: "How satisfied are you with fast and easy seat booking?" | Fault found: Double-barrelled (asks about both speed and ease) and assumes booking is already fast. | Corrected: "How easy is it to get a seat on your preferred bus today? (1 = Very difficult to 5 = Very easy)."
+
+[REQUIREMENT]
+UID: PLT-02
+TITLE: Pilot Correction 2 (Item 4 - Leading Question)
+STATEMENT: First draft: "Don't you agree that university buses are always overcrowded?" | Fault found: Leading wording pushes the respondent to agree. | Corrected: Neutral multiple-choice list asking which specific issues the student experienced in the last month.
+
+[REQUIREMENT]
+UID: PLT-03
+TITLE: Pilot Correction 3 (Item 1 - Missing Route Options)
+STATEMENT: First draft: "Which route do you take?" (blank text) | Fault found: Pilot tester was unsure whether to write stop name or route number. | Corrected: Added clear single-choice list of named Peshawar routes plus "Other".
+
+[[/SECTION]]
+
