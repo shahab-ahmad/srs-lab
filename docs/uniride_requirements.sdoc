@@ -1,0 +1,87 @@
+[DOCUMENT]
+TITLE: UniRide Requirements Catalogue
+
+[[SECTION]]
+TITLE: Booking and Seat Management Requirements
+
+[REQUIREMENT]
+UID: UR-REQ-001
+STATUS: Draft
+TITLE: Display free seats per route
+STATEMENT: The system shall display the number of available seats on each bus route for the next scheduled trip.
+RATIONALE: Replaces manual counting in paper registers so students and staff can check seat availability before booking. (Type: FR | Source: NEED-01, INT-01 | Priority: Must | Pattern: Always)
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-01
+
+[REQUIREMENT]
+UID: UR-REQ-002
+STATUS: Draft
+TITLE: Enforce route and department allotment quotas
+STATEMENT: Where department or route quotas are configured by the transport office, the system shall restrict seat bookings on that route to eligible students.
+RATIONALE: Prevents overcrowding on high-demand routes while keeping underused routes balanced. (Type: FR | Source: NEED-02, INT-01 | Priority: Must | Pattern: Where)
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-02
+
+[REQUIREMENT]
+UID: UR-REQ-003
+STATUS: Draft
+TITLE: Generate daily route occupancy report
+STATEMENT: When it is 6:30 am on each active university day, the system shall produce a summary report of booked occupancy per route.
+RATIONALE: Gives the Transport in-charge daily demand numbers to reassign buses across routes. (Type: FR | Source: NEED-03, INT-01 | Priority: Should | Pattern: When)
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-03
+
+[REQUIREMENT]
+UID: UR-REQ-004
+STATUS: Draft
+TITLE: Process semester seat registration
+STATEMENT: The system shall record and confirm an eligible student's semester seat registration within 5 seconds of submission.
+RATIONALE: Eliminates the three-day manual paper registration bottleneck at the start of each term. (Type: FR | Source: NEED-04, INT-01 | Priority: Must | Pattern: Always)
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-04
+
+[REQUIREMENT]
+UID: UR-REQ-005
+STATUS: Draft
+TITLE: Allow student seat self-selection
+STATEMENT: Where self-selection is enabled for a route, the system shall allow an eligible student to select an unbooked seat on their preferred bus.
+RATIONALE: Gives students direct seat choice where route capacity permits. (Type: FR | Source: NEED-05, INT-02 | Priority: Should | Pattern: Where)
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-05
+
+[REQUIREMENT]
+UID: UR-REQ-006
+STATUS: Draft
+TITLE: Display live bus position during active trip
+STATEMENT: While a bus trip is in progress, the system shall display the current bus position to students booked on that trip.
+RATIONALE: Stops students from waiting blindly at Peshawar stops when a bus is delayed. (Type: FR | Source: NEED-06, INT-02 | Priority: Must | Pattern: While)
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-06
+
+[REQUIREMENT]
+UID: UR-REQ-007
+STATUS: Draft
+TITLE: Release seat upon student cancellation
+STATEMENT: When a student cancels a seat booking at least 30 minutes before scheduled departure, the system shall release that seat for other eligible students.
+RATIONALE: Ensures cancelled seats do not travel empty while other students are waiting. (Type: FR | Source: NEED-07, INT-02 | Priority: Must | Pattern: When)
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-07
+
+[REQUIREMENT]
+UID: UR-REQ-008
+STATUS: Draft
+TITLE: Display student fee clearance status
+STATEMENT: The system shall display each student's current transport fee verification status as Verified or Unpaid on their profile screen.
+RATIONALE: Prevents boarding arguments by letting students confirm their fee clearance beforehand. (Type: FR | Source: NEED-08, INT-02 | Priority: Must | Pattern: Always)
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-08
+
+[[/SECTION]]
