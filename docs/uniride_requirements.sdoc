@@ -85,3 +85,78 @@ RELATIONS:
   VALUE: NEED-08
 
 [[/SECTION]]
+
+[[SECTION]]
+TITLE: Trip Operations, Safety, and Fee Enforcement Requirements
+
+[REQUIREMENT]
+UID: UR-REQ-009
+STATUS: Draft
+TITLE: Display trip passenger list to driver and gate security
+STATEMENT: The system shall display the verified passenger list for each scheduled bus trip to the assigned driver and main gate security.
+RATIONALE: Enables rapid boarding checks at stops and gate verification without paper lists. (Type: FR | Source: NEED-09, INT-03 | Priority: Must | Pattern: Always)
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-09
+
+[REQUIREMENT]
+UID: UR-REQ-010
+STATUS: Draft
+TITLE: Start or end bus trip with single action
+STATEMENT: The system shall let an assigned bus driver record trip start or trip end with one button action.
+RATIONALE: Keeps driver interaction distraction-free on busy Peshawar roads. (Type: FR | Source: NEED-10, INT-03 | Priority: Must | Pattern: Always)
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-10
+
+[REQUIREMENT]
+UID: UR-REQ-011
+STATUS: Draft
+TITLE: Block location collection outside active trips
+STATEMENT: If a bus trip is not in progress, then the system shall not collect or store the driver's device location.
+RATIONALE: Protects driver personal privacy outside scheduled duty hours. (Type: CON | Source: NEED-11, INT-03 | Priority: Must | Pattern: If-then)
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-11
+
+[REQUIREMENT]
+UID: UR-REQ-012
+STATUS: Draft
+TITLE: Send child boarding notification to parent
+STATEMENT: When a linked student is marked boarded on a bus trip, the system shall send a boarding SMS notification to the registered parent within 2 minutes.
+RATIONALE: Gives parents peace of mind and eliminates morning phone calls to the transport office. (Type: FR | Source: NEED-12, INT-03 | Priority: Should | Pattern: When)
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-12
+
+[REQUIREMENT]
+UID: UR-REQ-013
+STATUS: Draft
+TITLE: Provide trip status view to linked parents
+STATEMENT: While a linked student's assigned bus trip is in progress, the system shall display the bus route status to the registered parent.
+RATIONALE: Balances parent visibility during active trips while respecting driver off-duty privacy. (Type: FR | Source: NEED-13, INT-03 | Priority: Could | Pattern: While)
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-13
+
+[REQUIREMENT]
+UID: UR-REQ-014
+STATUS: Draft
+TITLE: Block seat confirmation for unpaid fees
+STATEMENT: If a student's transport fee status is unpaid, then the system shall not confirm that student's seat booking.
+RATIONALE: Enforces accounts office policy and prevents unpaid seat reservations. (Type: FR | Source: NEED-14, INT-01 | Priority: Must | Pattern: If-then)
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-14
+
+[REQUIREMENT]
+UID: UR-REQ-015
+STATUS: Draft
+TITLE: Allow same-day seat booking for verified students
+STATEMENT: Where a student holds Verified fee status and an unbooked seat exists at least 60 minutes before departure, the system shall allow same-day seat booking.
+RATIONALE: Gives fee-verified students day-of-travel flexibility without violating accounts rules. (Type: FR | Source: NEED-15, INT-02 | Priority: Should | Pattern: Where)
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-15
+
+[[/SECTION]]
